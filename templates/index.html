@@ -1,0 +1,108 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Insurance Assistant</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style/style.css') }}">
+</head>
+
+<body>
+
+<div class="chat-container">
+    <div class="header">🛡️ Insurance Assistant</div>
+
+    <div id="chat-box" class="chat-box">
+        <div class="bot-msg">
+            👋 Hi! I am your Insurance Assistant.<br>
+            How may I help you today?
+        </div>
+    </div>
+
+    <div class="input-area">
+        <input id="question" placeholder="Type your question..." autocomplete="off" />
+        <button id="askBtn">Send ➤</button>
+        <button id="startMic" class="mic-btn">🎤</button>
+    </div>
+</div>
+
+<script>
+async function askAPI(question) {
+  const res = await fetch("/ask", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ question })
+  });
+  return res.json();
+}
+
+const chatBox = document.getElementById("chat-box");
+const questionEl = document.getElementById("question");
+const askBtn = document.getElementById("askBtn");
+const micBtn = document.getElementById("startMic");
+
+// ✅ Append Message
+function appendMessage(msg, type) {
+  const bubble = document.createElement("div");
+  bubble.className = type === "user" ? "user-msg" : "bot-msg";
+  bubble.innerHTML = msg;
+  chatBox.appendChild(bubble);
+  chatBox.scrollTop = chatBox.scrollHeight;
+}
+
+// ✅ Remove last bot typing bubble
+function removeThinking() {
+  const thinking = document.querySelector(".thinking");
+  if (thinking) thinking.remove();
+}
+
+// ✅ TTS
+function speak(text) {
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = "en-IN";  
+  utter.rate = 1.0;
+  speechSynthesis.speak(utter);
+}
+
+// ✅ Handle Send
+askBtn.onclick = async () => {
+  const q = questionEl.value.trim();
+  if (!q) return;
+
+  appendMessage(q, "user");
+  questionEl.value = "";
+
+  // Show animated typing bubble
+  const think = document.createElement("div");
+  think.className = "bot-msg thinking";
+  think.innerHTML = "⏳ Thinking...";
+  chatBox.appendChild(think);
+
+  chatBox.scrollTop = chatBox.scrollHeight;
+
+  const data = await askAPI(q);
+
+  removeThinking();
+  appendMessage(data.answer, "bot");
+  speak(data.answer);
+};
+
+// ✅ Voice input
+let recognition;
+if ("webkitSpeechRecognition" in window) {
+  recognition = new webkitSpeechRecognition();
+  recognition.lang = "en-IN";
+  recognition.onresult = (e) => {
+    const text = e.results[0][0].transcript;
+    questionEl.value = text;
+    askBtn.click();
+  };
+}
+
+micBtn.onclick = () => {
+  if (recognition) recognition.start();
+  else alert("Voice not supported in this browser.");
+};
+</script>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+2025-11-02 09:11:22,308 INFO Starting: load PDF and prepare chunks
+2025-11-02 09:11:23,435 INFO Loaded 27 PDF pages
+2025-11-02 09:11:23,435 INFO Sample text preview: \U0001f7e6 SECTION 16: STUDENT CASE-RELATED FUPs  (Ref: Page 9 – Case Summary SOP)   Q1. What is STU FUP?  A1. STU means Student ID Proof Required. (Ref: Page 9)   Q2. What should be uploaded as education loan
+2025-11-02 09:11:23,437 INFO Prepared 86 document chunks
+2025-11-02 09:11:23,443 INFO Use pytorch device_name: cpu
+2025-11-02 09:11:23,443 INFO Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-02 09:11:27,685 INFO Loading existing Chroma DB from 'db_chroma'
+2025-11-02 09:11:28,173 INFO Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-11-02 09:11:28,308 INFO Auto-extracted 53 abbreviations from PDF (new: 44)
+2025-11-02 09:11:28,308 INFO Wrote abbreviations.json with 125 entries
+2025-11-02 09:11:28,332 INFO Starting Flask server
+2025-11-02 09:11:28,350 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.1.39:8000
+2025-11-02 09:11:28,350 INFO [33mPress CTRL+C to quit[0m
+2025-11-02 09:13:24,747 INFO Starting: load PDF and prepare chunks
+2025-11-02 09:13:25,693 INFO Loaded 27 PDF pages
+2025-11-02 09:13:25,693 INFO Sample text preview: \U0001f7e6 SECTION 16: STUDENT CASE-RELATED FUPs  (Ref: Page 9 – Case Summary SOP)   Q1. What is STU FUP?  A1. STU means Student ID Proof Required. (Ref: Page 9)   Q2. What should be uploaded as education loan
+2025-11-02 09:13:25,697 INFO Prepared 86 document chunks
+2025-11-02 09:13:25,697 INFO Use pytorch device_name: cpu
+2025-11-02 09:13:25,697 INFO Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-02 09:13:30,169 INFO Loading existing Chroma DB from 'db_chroma'
+2025-11-02 09:13:30,524 INFO Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-11-02 09:13:30,619 INFO Auto-extracted 53 abbreviations from PDF (new: 0)
+2025-11-02 09:13:30,619 INFO Wrote abbreviations.json with 125 entries
+2025-11-02 09:13:30,639 INFO Starting Flask server
+2025-11-02 09:13:30,650 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.1.39:8000
+2025-11-02 09:13:30,650 INFO [33mPress CTRL+C to quit[0m

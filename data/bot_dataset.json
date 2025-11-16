@@ -1,0 +1,1210 @@
+[
+  {
+    "question": "What is STU FUP?",
+    "answer": "STU means Student ID Proof Required."
+  },
+  {
+    "question": "What should be uploaded as education loan proof?",
+    "answer": "Upload a copy of the education loan sanction letter."
+  },
+  {
+    "question": "What is CAP FUP?",
+    "answer": "CAP requires submission of school/college admission proof (ID card, confirmation letter, etc.)."
+  },
+  {
+    "question": "When is CFR raised?",
+    "answer": "CFR asks for the school/c ollege fee receipt (stamped & named). (Ref: Page 9)"
+  },
+  {
+    "question": "What does RCP mean for student cases?",
+    "answer": "Resubmit School/College Admission Proof."
+  },
+  {
+    "question": "What does RCF mean?",
+    "answer": "Resubmit School/College Fee Receipt."
+  },
+  {
+    "question": "What is SOF in stude nt FUPs?",
+    "answer": "Schedule of Fees Structure or Course Cost."
+  },
+  {
+    "question": "When is RSF raised?",
+    "answer": "Resubmit Schedule of Fees. 🟦 SECTION 17: FINANCE -RELATED FUPs (Ref: Page 9–12 – Case Summary SOP)"
+  },
+  {
+    "question": "What does AIP mean in finance FUPs?",
+    "answer": "AIP means Additional Income Proof."
+  },
+  {
+    "question": "How many months of bank statements are usually required?",
+    "answer": "Last 6 months bank statements (BNK) are required."
+  },
+  {
+    "question": "What is PIN FUP?",
+    "answer": "PIN is Proposer Income Proof."
+  },
+  {
+    "question": "What does CPI stand for?",
+    "answer": "CPI means Computation of Income Required."
+  },
+  {
+    "question": "What is IT1 and IT2?",
+    "answer": "IT1 and IT2 refer to ITR received for one or two years as required."
+  },
+  {
+    "question": "What is NSB FUP about?",
+    "answer": "NSB requests clarification for salary mismatch in bank statement vs salary slip."
+  },
+  {
+    "question": "What does OCM mean?",
+    "answer": "OCM is clarification for occupation mismatch between application and documents."
+  },
+  {
+    "question": "What is EID?",
+    "answer": "Employee ID Card. (Ref: Page 9)"
+  },
+  {
+    "question": "What is RBK?",
+    "answer": "Rescan Bank Statement."
+  },
+  {
+    "question": "What does RIP mean?",
+    "answer": "Rescan Income Proof."
+  },
+  {
+    "question": "What do BK 1–BK5 indicate?",
+    "answer": "Bank statements received for 1–5 months; remaining months are required accordingly."
+  },
+  {
+    "question": "When is IB S used?",
+    "answer": "IBS requests to highlight salary in bank statement. (Ref: Page 9)"
+  },
+  {
+    "question": "What is SA1 and SA2?",
+    "answer": "SA1/SA2 indicate salary slip received for the latest 1–2 months with remaining months required. "
+  },
+  {
+    "question": "What is SUR?",
+    "answer": "SUR means add itional financial documents are required."
+  },
+  {
+    "question": "What is HIN?",
+    "answer": "HIN is Husband Income Proof (used for spouse -based financial validation). "
+  },
+  {
+    "question": "What is LPD?",
+    "answer": "LPD means Land Property Document. "
+  },
+  {
+    "question": "What is CP2 and CP3?",
+    "answer": "CP2/CP3 indicate Certificate of Income (COI) received for one or two years as per requirement.  🟦 SECTION 18: MEDICAL -RELATED FUPs (Ref: Page 11–13 – Case Summary SOP)"
+  },
+  {
+    "question": "What is MER?",
+    "answer": "MER means Medical Examin ation Report. (Ref: Page 11)"
+  },
+  {
+    "question": "What does ECG stand for?",
+    "answer": "Electrocardiogram. (Ref: Page 11)"
+  },
+  {
+    "question": "What is RUA?",
+    "answer": "Routine Urine Analysis. (Ref: Page 11)"
+  },
+  {
+    "question": "What is TMT?",
+    "answer": "Treadmill Exercise ECG. (Ref: Page 11)"
+  },
+  {
+    "question": "What is CBC?",
+    "answer": "Complete Blood Coun t. (Ref: Page 11)"
+  },
+  {
+    "question": "What does H1C refer to?",
+    "answer": "HbA1c (Diabetes Test). (Ref: Page 11)"
+  },
+  {
+    "question": "What is LIP?",
+    "answer": "Lipid Profile. (Ref: Page 11)"
+  },
+  {
+    "question": "What does PSA mean?",
+    "answer": "Prostate -Specific Antigen test. (Ref: Page 11)"
+  },
+  {
+    "question": "What is AUS in medical FUPs?",
+    "answer": "AUS refers to Australian antigen test. (Ref: Page 11)"
+  },
+  {
+    "question": "What is COT?",
+    "answer": "Urine Cotinine Test. (Ref: Page 11)"
+  },
+  {
+    "question": "What is CHM?",
+    "answer": "Child MER (medical examination report for children). (Ref: Page 11)"
+  },
+  {
+    "question": "What are S12 and S13?",
+    "answer": "S12 is fasting comb ination of 12 tests; S13 is non -fasting (random combination of F12). (Ref: Page 11)"
+  },
+  {
+    "question": "What is CXR?",
+    "answer": "Chest X -Ray. (Ref: Page 11)"
+  },
+  {
+    "question": "What is HV1?",
+    "answer": "HIV Test. (Ref: Page 11)"
+  },
+  {
+    "question": "What does LFT mean?",
+    "answer": "Liver Function Test. (Ref: Page 11)"
+  },
+  {
+    "question": "What is PFT?",
+    "answer": "Pulmonary Function Test. (Ref: Page 11)"
+  },
+  {
+    "question": "What does MED indicate?",
+    "answer": "Incomplete Medicals. (Ref: Page 11)"
+  },
+  {
+    "question": "What is ACY?",
+    "answer": "Acuity Risk Indicator. (Ref: Page 11)"
+  },
+  {
+    "question": "What is TUW?",
+    "answer": "Tele-Medicals Required. (Ref: Page 11)"
+  },
+  {
+    "question": "What is RSK?",
+    "answer": "Field Verification Pending (risk verification). (Ref: Page 11) 🟦 SECTION 19: COPS FOLLOW -UP POINTS (FUPs) (Ref: Page 12–13 – Case Summary SOP)"
+  },
+  {
+    "question": "What does IUW refer to under COPS FUPs?",
+    "answer": "IUW refers to the online application form. (Re f: Page 12)"
+  },
+  {
+    "question": "What does AIN mean?",
+    "answer": "Application form incomplete. (Ref: Page 12)"
+  },
+  {
+    "question": "What is BMD?",
+    "answer": "Branch Manager Declaration. (Ref: Page 12)"
+  },
+  {
+    "question": "What is CCR?",
+    "answer": "Client Confidential Report. (Ref: Page 12)"
+  },
+  {
+    "question": "What does CDF stand for here?",
+    "answer": "Customer Declaration Form. (Ref: Page 12)"
+  },
+  {
+    "question": "What is OCD?",
+    "answer": "Online Customer Declaration. (Ref: Page 12)"
+  },
+  {
+    "question": "What is OTP FUP for?",
+    "answer": "OTP Verification is pending. (Ref: Page 12)"
+  },
+  {
+    "question": "What is DLA?",
+    "answer": "Declaration of Life Assured. (Ref: Page 12)"
+  },
+  {
+    "question": "What d oes DCR mean?",
+    "answer": "Declaration Required. (Ref: Page 12)"
+  },
+  {
+    "question": "What is HID?",
+    "answer": "Husband ’s insurance details. (Ref: Page 12)"
+  },
+  {
+    "question": "What does HPD mean?",
+    "answer": "Husband Policy Document. (Ref: Page 12)"
+  },
+  {
+    "question": "What does PIV stand for?",
+    "answer": "Pre-Issuance Video. (Ref: Pag e 12)"
+  },
+  {
+    "question": "What is IPV?",
+    "answer": "IndusInd PIVV (pre -issuance video variant). (Ref: Page 12)"
+  },
+  {
+    "question": "What does VMR mean?",
+    "answer": "Video MER (video -based medical exam). (Ref: Page 12)"
+  },
+  {
+    "question": "What is NES in COPS FUPs?",
+    "answer": "NRI entry stamp. (Ref: Page 12)"
+  },
+  {
+    "question": "What is OEM?",
+    "answer": "Online ECS Mandate. (Ref: Page 12)"
+  },
+  {
+    "question": "What is OMD?",
+    "answer": "Online ECS/Direct Debit Mandate. (Ref: Page 12)"
+  },
+  {
+    "question": "What is PAL?",
+    "answer": "NSDL Form or Form 60 related to PAN linking. (Ref: Page 12)"
+  },
+  {
+    "question": "What is PMM?",
+    "answer": "Payout Mandate Mismatch. (Ref: Page 12 )"
+  },
+  {
+    "question": "What is MWP?",
+    "answer": "Married Women Property Act (document requirement). (Ref: Page 12)"
+  },
+  {
+    "question": "What does OAC mean?",
+    "answer": "Online ACR Pending. (Ref: Page 12)"
+  },
+  {
+    "question": "What does ACO indicate?",
+    "answer": "ACR agent code/name missing. (Ref: Page 12)"
+  },
+  {
+    "question": "What is PIO?",
+    "answer": "Person of Indian Origin. (Ref: Page 12)"
+  },
+  {
+    "question": "What is RCR?",
+    "answer": "Renewal Confidentiality Report. (Ref: Page 12)"
+  },
+  {
+    "question": "What is SAR in COPS?",
+    "answer": "Suitability assessment report. (Ref: Page 12) 🟦 SECTION 20: DOCUMENT TRIGGER MATRIX (Ref: Page 13–15 – Case Summary SOP)"
+  },
+  {
+    "question": "What is a document trigger matrix?",
+    "answer": "It shows which FUPs to raise if a document is given, blurred, not given, or mismatched. (Ref: Page 13)"
+  },
+  {
+    "question": "What trigger is used if an Identity Proof is blurred for the proposer?",
+    "answer": "RSI (Rescan Identi ty) is required. (Ref: Page 13)"
+  },
+  {
+    "question": "What trigger is used if Address Proof is not given for the proposer?",
+    "answer": "RSA (Re -upload Address Proof) should be raised. (Ref: Page 13)"
+  },
+  {
+    "question": "What trigger is raised for Life Assured age when missing?",
+    "answer": "DGE + EBI must be initiated for missing age proof. (Ref: Page 14)"
+  },
+  {
+    "question": "What should be done if LA photo is blurred?",
+    "answer": "Raise RLP (Rescan Life Assured Photograph). (Ref: Page 14)"
+  },
+  {
+    "question": "What to raise if Joint Life age proof is blurred?",
+    "answer": "RAG (Rescan Age) is raised. (Ref: Page 14)"
+  },
+  {
+    "question": "If pre -pop or bank confirmation is available, do we raise DNM or DGE?",
+    "answer": "If PRE POP/Bank Confirmation is given, DNM or DGE/EBI may not be required. (Ref: Page 14)"
+  },
+  {
+    "question": "What is the action when address pin code is missing?",
+    "answer": "Raise PIC (Pin Code on Address Proof Mismatch). (Ref: Page 14)"
+  },
+  {
+    "question": "If three different age documents are uploaded, what must be done?",
+    "answer": "All DOBs must match IUW; if not, raise DGE. (Ref: Page 14)"
+  },
+  {
+    "question": "What is RLI used for?",
+    "answer": "Resubmit ID Proof of Life Assure d when missing or unclear. (Ref: Page 14) 🟦 SECTION 21: CASE SUMMARY FORMAT (Ref: Page 15 – Case Summary SOP)"
+  },
+  {
+    "question": "What fields are included in the Case Summary format?",
+    "answer": "Application Number, Product Code, BRE Decision, BRE Requirement, Missing Documents , PIV given, PIV photo matches, Address proof matches IUW, Remarks, Financial Entry. (Ref: Page 15)"
+  },
+  {
+    "question": "How should Financial Entry be recorded?",
+    "answer": "Mark it as “AS PER ” documentation after verification. (Ref: Page 15)"
+  },
+  {
+    "question": "What must be included in Remarks?",
+    "answer": "Add relevant notes like discrepancies, clarifications, or special observations. (Ref: Page 15)"
+  },
+  {
+    "question": "Why is Application Number important in the summary?",
+    "answer": "It uniquely identifies the case and links to all supporting documents. (Ref: Page 15) 🟦 SECTION 22: NRI CASE DOCUMENTATION CHECKLIST (Ref: Page 16 – Case Summary SOP)"
+  },
+  {
+    "question": "What documents are required for NRI cases?",
+    "answer": "Passport, immigration stamp, NRI questionnaire, and address proof that matches IUW. (Ref: Page 16)"
+  },
+  {
+    "question": "What should be checked on the passport for NRI cases?",
+    "answer": "Name, address, DOB, validity date, and issuance date. (Ref: Page 16)"
+  },
+  {
+    "question": "What does immigration stamp verification involve?",
+    "answer": "Check the date of arrival and place. (Ref: Page 16)"
+  },
+  {
+    "question": "What details m ust be present in the NRI questionnaire?",
+    "answer": "Name, place of residency, date of arrival, date of leaving (within 180 days), passport number, PAN, and nationality. (Ref: Page 16)"
+  },
+  {
+    "question": "Can mailing address differ from permanent address in NRI cases?",
+    "answer": "One add ress is accepted if it matches IUW form and proof. (Ref: Page 16) 🟦 SECTION 23: INSURANCE TERM PLAN MATRIX & WAIVER ELIGIBILITY (Ref: Page 17–18 – Case Summary SOP)"
+  },
+  {
+    "question": "What is TSA in the product matrix?",
+    "answer": "TSA stands for Total Sum Assured. (Ref: Page 17)"
+  },
+  {
+    "question": "Which product code covers IPS I - Protect Smart?",
+    "answer": "T51 - T57 (within retention). (Ref: Page 17)"
+  },
+  {
+    "question": "What does “Within Retention ” mean?",
+    "answer": "It indicates cases falling within the underwriting retention limits. (Ref: Page 17)"
+  },
+  {
+    "question": "For which segment i s ₹1 Crore eligible for waiver?",
+    "answer": "Privilege Banking (PB Segment) is eligible for ₹1 Crore waiver. (Ref: Page 18)"
+  },
+  {
+    "question": "Which segment is eligible for ₹2 Crore waiver?",
+    "answer": "Wealth Management (WM Segment) is eligible for ₹2 Crore waiver. (Ref: Page 18)"
+  },
+  {
+    "question": "Is Experian Income Waiver available?",
+    "answer": "Yes, Experian Income Waiver is eligible for ₹1 Crore. (Ref: Page 18) 🟦 SECTION 24: FINANCIAL ELIGIBILITY (AGE MULTIPLIER) (Ref: Page 18–19 – Case Summary SOP)"
+  },
+  {
+    "question": "What is the Age Multiplier for saving plan for a ges 18–35?",
+    "answer": "25. (Ref: Page 18)"
+  },
+  {
+    "question": "What is the Age Multiplier for saving plan for ages 36–45?",
+    "answer": "20. (Ref: Page 18)"
+  },
+  {
+    "question": "For term plans, what is the age multiplier for 18–30?",
+    "answer": "35. (Ref: Page 19)"
+  },
+  {
+    "question": "What is the age multiplier for term plan ages 51–55?",
+    "answer": "10. (Ref: Page 19)"
+  },
+  {
+    "question": "What multiplier applies for ages above 60?",
+    "answer": "5. (Ref: Page 19) 🟦 SECTION 25: FINANCIAL DOCUMENTATION CHECKLIST (SALARY SLIPS, BANK, ITR, FORM 16) (Ref: Page 19–21 – Case Summary SOP)"
+  },
+  {
+    "question": "What mandatory fields must appear on a salary slip?",
+    "answer": "Name, Month, Designation, Company Name, PAN, PF No., Bank Account No., and signature/stamp. (Ref: Page 19)"
+  },
+  {
+    "question": "Are handwritten salary slips accepted?",
+    "answer": "No, handwritten slips or slips without signat ure/stamp are not accepted. (Ref: Page 19)"
+  },
+  {
+    "question": "How many months of latest salary slips are generally required?",
+    "answer": "Latest 2 months are required if the case is within retention. (Ref: Page 19)"
+  },
+  {
+    "question": "What should be visible in the bank statement for salary cases ?",
+    "answer": "Latest 3 months ’ salary must be clearly credited. (Ref: Page 19)"
+  },
+  {
+    "question": "What must match in the bank statement?",
+    "answer": "The name must match the IUW form. (Ref: Page 19)"
+  },
+  {
+    "question": "Are foreign bank statements accepted?",
+    "answer": "Yes, but they must be converted to INR and data filled accordingly. (Ref: Page 19)"
+  },
+  {
+    "question": "What should be checked on Form 16?",
+    "answer": "Assessment year, name & company match, issuing authority, gross salary validation, and completeness of Part A and Part B. (Ref: Page 19)"
+  },
+  {
+    "question": "Is CPI compulsory with ITR?",
+    "answer": "Yes, CPI is compulsory with each ITR. (Ref: Page 20)"
+  },
+  {
+    "question": "Can company ITR be used for individual verification?",
+    "answer": "No, company ITR is not valid for individuals. (Ref: Page 20) 🟦 SECTION 12: BASIC ABBREVIATIONS (Ref: Page 7 – Case Summary SOP)"
+  },
+  {
+    "question": "What does IDM stand for?",
+    "answer": "IDM means Identity Proof. (Ref: Page 7)"
+  },
+  {
+    "question": "What does ADP represent?",
+    "answer": "ADP stands for Address Proof. (Ref: Page 7)"
+  },
+  {
+    "question": "What is the full form of PAN?",
+    "answer": "Permanent Account Number. (Ref: Page 7)"
+  },
+  {
+    "question": "Expand ACR.",
+    "answer": "Agent Confidentiality Report. (Ref: Page 7)"
+  },
+  {
+    "question": "What is CDF?",
+    "answer": "Customer Declaration Form. (Ref: Page 7)"
+  },
+  {
+    "question": "What does KYP mean?",
+    "answer": "Know Your Photo. (Ref: Page 7)"
+  },
+  {
+    "question": "What is OCD?",
+    "answer": "Online Customer Declaration. (Ref: Page 7)"
+  },
+  {
+    "question": "What does SAR refer to ?",
+    "answer": "Suitability Assessment Report. (Ref: Page 7)"
+  },
+  {
+    "question": "What is OMD?",
+    "answer": "Online ECS / Direct Debit Mandate. (Ref: Page 7)"
+  },
+  {
+    "question": "Expand POM.",
+    "answer": "Pay-out Mandate. (Ref: Page 7) 🟦 SECTION 13: PROPOSER -RELATED FUPs (Ref: Page 7–9 – Case Summary SOP)"
+  },
+  {
+    "question": "What is ADP FUP used for?",
+    "answer": "It means Address Proof Required for the proposer. (Ref: Page 7)"
+  },
+  {
+    "question": "What does AAD stand for in FUPs?",
+    "answer": "Mismatch in Address Proof. (Ref: Page 7)"
+  },
+  {
+    "question": "When is KYP FUP raised?",
+    "answer": "When a photo of the proposer is required. (Ref: Page 7)"
+  },
+  {
+    "question": "What does RPH indicate?",
+    "answer": "Image Unclear – Rescan Required. (Ref: Page 7)"
+  },
+  {
+    "question": "What is RSI FUP?",
+    "answer": "Rescan Identity Proof. (Ref: Page 7)"
+  },
+  {
+    "question": "What does IDM FUP mean?",
+    "answer": "Identity Proof Required. (Ref: Page 7)"
+  },
+  {
+    "question": "When do we raise AGE FUP?",
+    "answer": "When A ge Proof is Not Submitted. (Ref: Page 7)"
+  },
+  {
+    "question": "What is DGE FUP for?",
+    "answer": "Declaration Required for DOB Mismatch. (Ref: Page 7)"
+  },
+  {
+    "question": "What does DEN mean?",
+    "answer": "Declaration Required for Gender Mismatch. (Ref: Page 7)"
+  },
+  {
+    "question": "When is DNM raised?",
+    "answer": "When there is a Name Mismatch in documents. (Ref: Page 7)"
+  },
+  {
+    "question": "What is RSA FUP?",
+    "answer": "Re-upload Address Proof. (Ref: Page 7)"
+  },
+  {
+    "question": "What does PIC stand for?",
+    "answer": "Pin Code on Address Proof Mismatch. (Ref: Page 7) 🟦 SECTION 14: JOINT LIFE -RELATED FUPs (Ref: Page 8 – Case Summary SOP)"
+  },
+  {
+    "question": "What is AGJ FUP?",
+    "answer": "Joint Life Age Proof Required. (Ref: Page 8)"
+  },
+  {
+    "question": "What does JAD mean?",
+    "answer": "Joint Life Address Proof. (Ref: Page 8)"
+  },
+  {
+    "question": "What is JAP FUP?",
+    "answer": "Joint Life Photo Required. (Ref: Page 8)"
+  },
+  {
+    "question": "Expand JID.",
+    "answer": "Joint Life Identity Proof. (Ref: Page 8) 🟦 SECTION 15: LIFE ASSURED -RELATED FUPs (Ref: Page 8–9 – Case Summary SOP)"
+  },
+  {
+    "question": "What does LID stand for?",
+    "answer": "ID Proof of Life Assured. (Ref: Page 8)"
+  },
+  {
+    "question": "What is RLI?",
+    "answer": "Resubmit ID Proof of LA. (Ref: Page 8)"
+  },
+  {
+    "question": "When do we raise LDA?",
+    "answer": "When Address Proof of LA is required. (Ref: Page 8)"
+  },
+  {
+    "question": "What is LAA FUP?",
+    "answer": "LA Address Proof Mismatch. (Ref: Page 8)"
+  },
+  {
+    "question": "What is RLA?",
+    "answer": "Resubmit Address Proof of LA. (Ref: Page 8)"
+  },
+  {
+    "question": "When is AGE FUP raised for LA?",
+    "answer": "When Age Pro of is not submitted for LA. (Ref: Page 8)"
+  },
+  {
+    "question": "What is DGE + EBI used for?",
+    "answer": "For DOB Mismatch Declaration and Electronic Benefit Illustration. (Ref: Page 8)"
+  },
+  {
+    "question": "What is RLP?",
+    "answer": "Rescan Life Assured Photograph. (Ref: Page 8)"
+  },
+  {
+    "question": "What does LAP stand for?",
+    "answer": "Life Assured Photo. (Ref: Page 8) 🟦 SECTION 3: SINGLE SCREEN VERIFICATION (Ref: Page 1 – Case Summary SOP)"
+  },
+  {
+    "question": "What is Single Screen Verification?",
+    "answer": "It’s the stage where Aadhaar and PAN details, nominee details, and DRC category are verified before underwriting. (Ref: Page 1)"
+  },
+  {
+    "question": "Which details must be filled in during Single Screen Verification?",
+    "answer": "You must fill in the Aadhaar last 4 digits and PAN card details. (Ref: Page 1)"
+  },
+  {
+    "question": "What needs to be checked during this step?",
+    "answer": "Verify nominee details and DRC category to ensure data accuracy. (Ref: Page 1)"
+  },
+  {
+    "question": "What should I do after entering all detail s?",
+    "answer": "Click on “Underwrite ” to proceed to the next step. (Ref: Page 1)"
+  },
+  {
+    "question": "What happens if PAN details are incorrect?",
+    "answer": "Update or request the correct document before proceeding. (Ref: Page 1)"
+  },
+  {
+    "question": "Are nominee details mandatory?",
+    "answer": "Yes, nominee details a re mandatory for all applications. (Ref: Page 1)"
+  },
+  {
+    "question": "What is DRC category?",
+    "answer": "It’s a classification used for determining underwriting requirements and risk categories. (Ref: Page 1) 🟦 SECTION 4: FINANCIAL DATA ENTRY (Ref: Page 1 – Case Summary SOP)"
+  },
+  {
+    "question": "How do I access financial data entry?",
+    "answer": "Click on the “MARS ” screen within IONE. (Ref: Page 1)"
+  },
+  {
+    "question": "Which financial documents are used for entry?",
+    "answer": "Salary Slip, Bank Statement, ITR (Individual), CPI, and Form 16. (Ref: Page 1)"
+  },
+  {
+    "question": "What should be verifie d while entering financial data?",
+    "answer": "Ensure all values match the uploaded financial documents. (Ref: Page 1)"
+  },
+  {
+    "question": "What if a financial document is missing?",
+    "answer": "Raise a requirement or FUP as per the document checklist. (Ref: Page 1)"
+  },
+  {
+    "question": "Why is financial data important in underwriting?",
+    "answer": "It helps assess the customer ’s financial eligibility and risk profile. (Ref: Page 1) 🟦 SECTION 5: DOCUMENT VIEWER (Ref: Page 1 – Case Summary SOP)"
+  },
+  {
+    "question": "How do I open customer documents in IONE?",
+    "answer": "Click on “View Documents ” to access all uploaded files. (Ref: Page 1)"
+  },
+  {
+    "question": "Which documents can be seen under Document Viewer?",
+    "answer": "All documents uploaded for verification such as KYC, income, and medical proofs. (Ref: Page 1)"
+  },
+  {
+    "question": "Can I download documents from the viewer?",
+    "answer": "Yes, if required for verification purposes. (Ref: Page 1)"
+  },
+  {
+    "question": "What should I do if a document is blurred?",
+    "answer": "Raise a “Rescan Required ” FUP like RSI or RPH. (Ref: Page 15)"
+  },
+  {
+    "question": "What happens if a document is missing in the viewer?",
+    "answer": "Raise the respective “Required ” FUP such as IDM or ADP. (Ref: Page 15) 🟦 SECTION 6: DECISION SCREEN (Ref: Page 1 – Case Summary SOP)"
+  },
+  {
+    "question": "What is the Decision Screen used for?",
+    "answer": "To take final underwriting decisions and manage pending requirements. (Ref: Page 1)"
+  },
+  {
+    "question": "What shou ld I do if a requirement like ACR is pending?",
+    "answer": "Select “Additional Document, ” choose “ACR, ” select code “AMR – Add Extra Reason, ” and click “Add. ” (Ref: Page 1)"
+  },
+  {
+    "question": "What does XS mean as a final decision?",
+    "answer": "It indicates that the case has been accepted w ith discrepancies closed. (Ref: Page 1)"
+  },
+  {
+    "question": "What should be entered in the comments box?",
+    "answer": "Paste any missing document FUPs or final remarks. (Ref: Page 1)"
+  },
+  {
+    "question": "What should I do after updating the decision?",
+    "answer": "Click “Update ” to save the case decision. (Ref: Page 1) 🟦 SECTION 7: COMMENT SCREEN (Ref: Page 1 – Case Summary SOP)"
+  },
+  {
+    "question": "What is the purpose of the Comment Screen?",
+    "answer": "It is used to paste and save final comments regarding the case summary. (Ref: Page 1 )"
+  },
+  {
+    "question": "Where should I get the final comment from?",
+    "answer": "Copy it from Notepad and paste it into the comment box. (Ref: Page 1)"
+  },
+  {
+    "question": "What should I do after pasting the comment?",
+    "answer": "Click “Save (Yes) ” to confirm and record the comment. (Ref: Page 1) 🟦 SECTION 8: REFER TO CUW (Ref: Page 1 – Case Summary SOP)"
+  },
+  {
+    "question": "What does CUW stand for?",
+    "answer": "CUW refers to Central Underwriting. (Ref: Page 1)"
+  },
+  {
+    "question": "When should a case be referred to CUW?",
+    "answer": "When all discrepancies are closed and underwriting comments are added. (Ref: Page 1)"
+  },
+  {
+    "question": "How do I refer a case to CUW?",
+    "answer": "Click “Refer to CUW, ” paste comments in the CUW box, accept discrepancies, and click “Save. ” (Ref: Page 1)"
+  },
+  {
+    "question": "Why do we need to ref er a case to CUW?",
+    "answer": "To get approval from central underwriting once verification is complete. (Ref: Page 1) 🟦 SECTION 9: CASE PRIORITIZATION (Ref: Page 5 – Case Summary SOP)"
+  },
+  {
+    "question": "How should cases be prioritized?",
+    "answer": "Follow the FIFO method — process olde r cases first. (Ref: Page 5)"
+  },
+  {
+    "question": "Which cases should be handled first if highlighted in red?",
+    "answer": "Red-highlighted cases are priority cases and must be handled immediately. (Ref: Page 5)"
+  },
+  {
+    "question": "Why is FIFO used in prioritization?",
+    "answer": "It ensures fairness and time ly processing of all pending cases. (Ref: Page 5) 🟦 SECTION 10: SUMMARY CHECKLIST (Ref: Page 5 – Case Summary SOP)"
+  },
+  {
+    "question": "What items must be verified in the summary checklist?",
+    "answer": "Application No, Product Code, BRE Decision, BRE Requirement, Missing Docs, P IV, Address Proof, Remarks, Financial Entry. (Ref: Page 5)"
+  },
+  {
+    "question": "What should I check for Product Code?",
+    "answer": "Confirm that the product code mentioned in the summary is accurate. (Ref: Page 5)"
+  },
+  {
+    "question": "What should I do if any missing documents are found?",
+    "answer": "Document them under “Missing Docs ” and raise appropriate FUPs. (Ref: Page 5)"
+  },
+  {
+    "question": "How to confirm PIV photo accuracy?",
+    "answer": "Match it with the given photo and OVD photo. (Ref: Page 5)"
+  },
+  {
+    "question": "How to mark financial entry?",
+    "answer": "Mark it as “AS PER ” documentation after review. (Ref: Page 5) 🟦 SECTION 11: IDENTITY VERIFICATION DOCUMENT CHECKLIST (Ref: Page 5–7 – Case Summary SOP)"
+  },
+  {
+    "question": "What documents are valid for identity verification?",
+    "answer": "Passport, Driving License, Aadhaar Card, Voter ID, Birth Certificate, Baptism Certificate, PAN, or Bank Confirmation Certificate. (Ref: Page 5–7)"
+  },
+  {
+    "question": "What should be verified in a passport?",
+    "answer": "Name, address, DOB, validity date, issuance date, and place of issuance. (Ref: Page 5–7)"
+  },
+  {
+    "question": "Which points must be checked in a Driving License?",
+    "answer": "Name, address, DOB, validity date, and issuance date. (Ref: Page 5–7)"
+  },
+  {
+    "question": "What must be verified on Aadhaar?",
+    "answer": "Name, address, Aadhaar number, and date of birth. (Ref: Page 6)"
+  },
+  {
+    "question": "What must be verified on a Voter ID?",
+    "answer": "Name, DOB, address, and Voter ID number. (Ref: Page 6)"
+  },
+  {
+    "question": "What details should be checked on a Birth Certificate?",
+    "answer": "Name, DOB, gender, and paren ts’ names. (Ref: Page 6)"
+  },
+  {
+    "question": "What are key checks for a Baptism Certificate?",
+    "answer": "Name, DOB, gender, parents ’ names, and church stamp. (Ref: Page 6)"
+  },
+  {
+    "question": "What must be verified for PAN?",
+    "answer": "Name, PAN number, DOB, and NSDL authenticity. (Ref: Page 6)"
+  },
+  {
+    "question": "What d etails are on Bankers Confirmation Certificate?",
+    "answer": "Name, DOB, and application number. (Ref: Page 6)"
+  },
+  {
+    "question": "What happens if NSDL shows “true ” PAN?",
+    "answer": "The PAN will be considered valid and closed. (Ref: Page 6) 🟦 SECTION 2: LOOKUP & DEDUP VERIFICATION (Ref: Page 1 – Case Summary SOP)"
+  },
+  {
+    "question": "What is lookup and dedup verification?",
+    "answer": "It’s the process of verifying customer details like name, DOB, PAN, address, gender, mobile number, and advisor code to check for duplication. (Ref: Page 1)"
+  },
+  {
+    "question": "Why is dedup veri fication important?",
+    "answer": "It ensures that the customer doesn ’t already exist in the database and helps prevent duplicate or fraudulent cases. (Ref: Page 1)"
+  },
+  {
+    "question": "How do I start the lookup verification?",
+    "answer": "Click on “Posidex Dedup, ” then click “Proceed. ” (Ref: Page 1)"
+  },
+  {
+    "question": "Which customer details must be verified during dedup?",
+    "answer": "Verify first and last name, date of birth, PAN number, address, gender, mobile number, and advisor code. (Ref: Page 1)"
+  },
+  {
+    "question": "What tool is used for dedup checking?",
+    "answer": "The Posidex Dedup too l is used to perform duplicate checks. (Ref: Page 1)"
+  },
+  {
+    "question": "What happens if a duplicate record is found?",
+    "answer": "The system will show a possible match; review and decide whether to proceed or update. (Ref: Page 1)"
+  },
+  {
+    "question": "What should I do if the customer ’s PAN or DOB mismatches?",
+    "answer": "Raise the respective FUP or mismatch reason before continuing underwriting. (Ref: Page 1)"
+  },
+  {
+    "question": "Can lookup verification be skipped?",
+    "answer": "No, lookup and dedup verification is mandatory before proceeding with underwriting. (Ref: Page 1)"
+  },
+  {
+    "question": "How is the advisor code verified?",
+    "answer": "Ensure the advisor code in IONE matches the advisor details provided in the application. (Ref: Page 1)"
+  },
+  {
+    "question": "What should I do after completing dedup verification?",
+    "answer": "Click “Proceed ” to continue to the next step — Single Screen Verification. (Ref: Page 1) 🟦 SECTION 1: LOGIN TO IONE & CP TASK LIST (Ref: Page 1 – Case Summary SOP)"
+  },
+  {
+    "question": "What is the first step in the Case Summary process?",
+    "answer": "The first step is to log in to the IONE (MCA Portal) using your individual User ID and Password. (Ref: Page 1)"
+  },
+  {
+    "question": "How can I access the IONE portal?",
+    "answer": "Open the IONE (MCA Portal) and enter your assigned User ID and Password. (Ref: Page 1)"
+  },
+  {
+    "question": "What login credentials do I need for IONE?",
+    "answer": "You must use your own individual User ID and Password. (Ref: Page 1)"
+  },
+  {
+    "question": "What should I do if I forget my IONE password?",
+    "answer": "Reset the password using the IONE password -reset option or contact your admin. (Ref: Page 1)"
+  },
+  {
+    "question": "What are the options available after logging in?",
+    "answer": "After login, three options appear – UW (Underwriter), MIS Info, and CP Task List. (Ref: Page 1)"
+  },
+  {
+    "question": "Where can I find the CP Task List in IONE?",
+    "answer": "Navigate through UW → CP Task List → CP Common Pool. (R ef: Page 1)"
+  },
+  {
+    "question": "Which applications should I select from the CP Common Pool?",
+    "answer": "Select applications whose numbers start with OS or OB. (Ref: Page 1)"
+  },
+  {
+    "question": "What is the meaning of OS and OB applications?",
+    "answer": "They represent application number prefixes for selec tion within the CP Common Pool. (Ref: Page 1)"
+  },
+  {
+    "question": "Why is accessing the CP Task List important?",
+    "answer": "It allows you to retrieve and process customer applications assigned to underwriters. (Ref: Page 1)"
+  },
+  {
+    "question": "How can I identify high -priority cases in the CP Tas k List?",
+    "answer": "Cases highlighted in red should be given priority as per FIFO method. (Ref: Page 5)"
+  },
+  {
+    "question": "What does FIFO mean in prioritization?",
+    "answer": "FIFO stands for “First In First Out, ” meaning older cases are processed before newer ones. (Ref: Page 5)"
+  },
+  {
+    "question": "What happens if I select the wrong application in the CP Common Pool?",
+    "answer": "Deselect it and reopen the correct case to avoid wrong data entry. (Ref: Page 1)"
+  },
+  {
+    "question": "Can multiple users work on the same application in IONE?",
+    "answer": "No, only the assigned underwriter should work on a case to maintain accuracy. (Ref: Page 1)"
+  },
+  {
+    "question": "What are the main platforms used in the Case Summary process?",
+    "answer": "The process uses IONE (MCA Portal) and UDS. (Ref: Page 1)"
+  },
+  {
+    "question": "Where can I find the UDS login link?",
+    "answer": "The UDS portal can b e accessed at https://uds.iciciprulife.com/App/UDS/login (Ref: Page 5)"
+  },
+  {
+    "question": "What is the link for I -ONE portal access?",
+    "answer": "https://10.189.128.22/home/NewBusiness/ione/ (Ref: Page 5)"
+  },
+  {
+    "question": "Do I need separate credentials for UDS and IONE?",
+    "answer": "Yes, each platform requires its own User ID and Password. (Ref: Page 1)"
+  },
+  {
+    "question": "What is the role of UDS in the Case Summary process?",
+    "answer": "UDS is used to view and verify past application details through New Business View. (Ref: Page 5)"
+  },
+  {
+    "question": "What is the difference between UDS and IONE?",
+    "answer": "IONE is used for underwriting and work flow processing, while UDS is used for document verification and past -application view. (Ref: Page 5)"
+  },
+  {
+    "question": "How do I access past application data in UDS?",
+    "answer": "Login → Click New Business View → Enter application number → Split View. (Ref: Page 5)"
+  },
+  {
+    "question": "When s hould I use Split View in UDS?",
+    "answer": "Use Split View to compare old and new application details. (Ref: Page 5)"
+  },
+  {
+    "question": "What happens after I view applications in UDS?",
+    "answer": "You can cross -verify all customer documents and update the Case Summary checklist. (Ref: Page 5)"
+  },
+  {
+    "question": "What kind of cases appear in UDS?",
+    "answer": "All new and past applications submitted through IUW and IONE platforms. (Ref: Page 5)"
+  },
+  {
+    "question": "Can I open multiple UDS applications at once?",
+    "answer": "It’s recommended to work on one case at a time for accuracy and data security. (Ref: Page 5)"
+  },
+  {
+    "question": "How do I confirm my login was successful?",
+    "answer": "After logging in, you ’ll see the dashboard with UW, MIS Info, and CP Task List options. (Ref: Page 1) 🟦 SECTION 26: DOCUMENT VERIFICATION & CHECKLIST (Ref: Pages 20–23 – Case Summary SOP)"
+  },
+  {
+    "question": "What should be verified for age?",
+    "answer": "DOB must match the IUW form; if mismatched, raise DGE and update DOB in iONE. (Ref: Page 20)"
+  },
+  {
+    "question": "What are accepted proofs for age?",
+    "answer": "DIGILOCKER documents or PRE POP/Bankers Confirmation Certifica te are accepted. (Ref: Page 20)"
+  },
+  {
+    "question": "Why is correct DOB important?",
+    "answer": "Incorrect age affects premium, medicals, and financial eligibility. (Ref: Page 20)"
+  },
+  {
+    "question": "How is address checked?",
+    "answer": "Address must match IUW form 90 %, and pin code 100 %; mismatches raise PIC. (Ref: Page 20)"
+  },
+  {
+    "question": "What if mailing and permanent addresses differ?",
+    "answer": "Ask for AAD – Address Difference declaration. (Ref: Page 20)"
+  },
+  {
+    "question": "Are DIGILOCKER address proofs accepted?",
+    "answer": "Yes, DIGILOCKER documents are acceptable. (Ref: Page 20)"
+  },
+  {
+    "question": "What to do if pin code is missing in the proof?",
+    "answer": "Re-raise ADP. (Ref: Page 20)"
+  },
+  {
+    "question": "How is gender verified?",
+    "answer": "Gender must match IUW form for both proposer and LA; otherwise raise DEN + EBI. ( Ref: Page 21)"
+  },
+  {
+    "question": "Who should be the nominee?",
+    "answer": "A Class 1 heir – spouse, children, parents, or siblings. (Ref: Page 21)"
+  },
+  {
+    "question": "What if nominee is non -Class 1?",
+    "answer": "It increases moral hazard and needs further review. (Ref: Page 21)"
+  },
+  {
+    "question": "How is PIV verified?",
+    "answer": "PIV photo must match KYP; two slightly different photos preferred. (Ref: Page 21)"
+  },
+  {
+    "question": "Are single photos acceptable for PIV?",
+    "answer": "Yes, one photo is acceptable if clarity is good. (Ref: Page 21)"
+  },
+  {
+    "question": "Why is PIV important?",
+    "answer": "It ensures the LA underst ands policy terms and benefits. (Ref: Page 21)"
+  },
+  {
+    "question": "What must be verified for PAN?",
+    "answer": "Physical PAN required; NSDL TRUE outcome confirms authenticity. (Ref: Page 21)"
+  },
+  {
+    "question": "Is Form 60 acceptable?",
+    "answer": "Yes, for NRI cases with income < ₹ 2.5 L or"
+  },
+  {
+    "question": "b = Nil. (Ref: Page 21) Q16. What does OEM/OMD refer to?",
+    "answer": "Online ECS/Direct Debit Mandate – account and premium must match docs. (Ref: Page 22)"
+  },
+  {
+    "question": "What if name or IFSC mismatch occurs?",
+    "answer": "Raise TPK/TPD or OMD with reason. (Ref: Page 22)"
+  },
+  {
+    "question": "Does ICICI ban k require IFSC?",
+    "answer": "No, ICICI Bank cases do not require IFSC. (Ref: Page 22)"
+  },
+  {
+    "question": "What is POM check?",
+    "answer": "Verify account number, proposer name, IFSC, MICR, application number, and bank name against IUW. (Ref: Page 22)"
+  },
+  {
+    "question": "What if POM status = PASS?",
+    "answer": "No supporting documents are needed. (Ref: Page 22)"
+  },
+  {
+    "question": "What if POM status = FAIL?",
+    "answer": "Obtain bank statement or cheque copy. (Ref: Page 22)"
+  },
+  {
+    "question": "What is Pre -Pop check?",
+    "answer": "Ensure application number, name, address, DOB, bank name, and PAN match IUW. (Ref: Page 22)"
+  },
+  {
+    "question": "When is Pre -Pop used?",
+    "answer": "For AU and ICICI bank cases; if Pre -Pop exists, don ’t raise DNM/DGE/AAD. (Ref: Page 22)"
+  },
+  {
+    "question": "What does ACR verify?",
+    "answer": "Agent code, signature, date, and place must match IUW. (Ref: Page 22)"
+  },
+  {
+    "question": "What if agent is related to applicant?",
+    "answer": "Raise CCR (Client Confidential Report). (Ref: Page 22)"
+  },
+  {
+    "question": "What if health questions = “Yes”?",
+    "answer": "Refer case to CUW. (Ref: Page 22)"
+  },
+  {
+    "question": "What if agent took policy on self?",
+    "answer": "Mention this in remarks and accept ACR without agent code if CABR mail received. (Ref: Page 22)"
+  },
+  {
+    "question": "What does CDF/OCD verify?",
+    "answer": "Application number must match IUW and OTP authenticated on/after IUW date. (Ref: Page 23)"
+  },
+  {
+    "question": "Can offline CDF be accepted?",
+    "answer": "Yes, offline CDF is acceptable. (Ref: Page 23)"
+  },
+  {
+    "question": "What does SAR verify?",
+    "answer": "Application number, applicant name, and agent code must match IUW. (Ref: Page 23)"
+  },
+  {
+    "question": "For SCB cases, what extra document to check?",
+    "answer": "“Need Analysis ” report. (Ref: Page 23)"
+  },
+  {
+    "question": "What if SAR/DAR discrepancy is raised?",
+    "answer": "Mention the reason in remarks. (Ref: Page 23) 🟦 SECTION 27: BRE DECISION & REQUIREMENT HANDLING (Ref: Page 21–22 – Case Summary SOP)"
+  },
+  {
+    "question": "What does BRE stand for?",
+    "answer": "BRE means Business Rule Engine . It automatically evaluates the case based on predefined underwriting parameters. (Ref: Page 21)"
+  },
+  {
+    "question": "How is BRE Decision reflected in the case summary?",
+    "answer": "The BRE Decision field shows whether the case is Approved, Declined, or Needs Review. (Ref: Page 21 )"
+  },
+  {
+    "question": "What is BRE Requirement?",
+    "answer": "It indicates any pending requirements, such as medical, financial, or document proofs needed to process the case. (Ref: Page 21)"
+  },
+  {
+    "question": "When should a manual review be done?",
+    "answer": "If the BRE Decision = “Refer ” or “Review, ” the underwriter must manually analyze the case details. (Ref: Page 21)"
+  },
+  {
+    "question": "What action should be taken if BRE is “Auto Approve ”?",
+    "answer": "Proceed to finalize and ensure that no FUP or compliance issues are pending. (Ref: Page 21)"
+  },
+  {
+    "question": "What should be done if BRE Deci sion = “Decline ”?",
+    "answer": "Verify inputs and documents; if still valid, escalate to the Credit Underwriting (CUW) team for review. (Ref: Page 21)"
+  },
+  {
+    "question": "Can an underwriter override a BRE decision?",
+    "answer": "Only if properly justified and approved by CUW or HO underwrite r. (Ref: Page 21)"
+  },
+  {
+    "question": "What if BRE requirement shows incomplete medicals?",
+    "answer": "Raise FUP “MED ” and follow up for pending medical tests or reports. (Ref: Page 22)"
+  },
+  {
+    "question": "When does BRE auto -trigger FUPs?",
+    "answer": "When key inputs like age, income, or medical data are m issing. (Ref: Page 22)"
+  },
+  {
+    "question": "How should underwriters note BRE decisions in remarks?",
+    "answer": "Record the BRE Decision, Requirement, and any deviation observed. (Ref: Page 22) 🟦 SECTION 28: QUALITY CHECK & CASE REVIEW (Ref: Page 22 – Case Summary SOP)"
+  },
+  {
+    "question": "What is the purpose of quality check (QC)?",
+    "answer": "To ensure all verification steps are completed accurately before final approval. (Ref: Page 22)"
+  },
+  {
+    "question": "Who performs QC review?",
+    "answer": "The Quality Check team or designated reviewer. (Ref: Page 22)"
+  },
+  {
+    "question": "What should be verified during QC?",
+    "answer": "Document completeness, signature match, photo match, and correct FUP tagging. (Ref: Page 22)"
+  },
+  {
+    "question": "What happens if QC finds missing details?",
+    "answer": "QC raises FUP remarks and sends the case back to the underwriter for correction. (Ref: P age 22)"
+  },
+  {
+    "question": "How is a case marked as QC Completed?",
+    "answer": "After all raised points are cleared and verified. (Ref: Page 22)"
+  },
+  {
+    "question": "What should underwriters do after QC completion?",
+    "answer": "Close the case with final remarks and ensure all documents are uploaded. (Ref: P age 22) 🟦 SECTION 29: ESCALATION MATRIX (Ref: Page 22–23 – Case Summary SOP)"
+  },
+  {
+    "question": "What is the escalation matrix used for?",
+    "answer": "It defines whom to contact for specific issues during the underwriting process. (Ref: Page 22)"
+  },
+  {
+    "question": "Who handles system errors or login issues?",
+    "answer": "IT Helpdesk or System Support Team. (Ref: Page 22)"
+  },
+  {
+    "question": "Who should be contacted for BRE logic clarification?",
+    "answer": "Credit Underwriting (CUW) or Product Team. (Ref: Page 22)"
+  },
+  {
+    "question": "For unclear FUP reasons, whom to contact?",
+    "answer": "Team Lead or QC re viewer. (Ref: Page 22)"
+  },
+  {
+    "question": "Who resolves medical report delays?",
+    "answer": "Medical Team or Vendor Partner. (Ref: Page 22)"
+  },
+  {
+    "question": "When should a case be escalated to HO?",
+    "answer": "For policy deviations, system rejections, or unclear documentation not resolvable at branch level. (Ref: Page 22) 🟦 SECTION 30: FINAL CASE SUBMISSION (Ref: Page 23 – Case Summary SOP)"
+  },
+  {
+    "question": "What must be verified before final submission?",
+    "answer": "All FUPs closed, documents uploaded, remarks updated, and BRE requirement fulfilled. (Ref: Page 23)"
+  },
+  {
+    "question": "Who performs the final submission?",
+    "answer": "The underwriter or assigned reviewer after QC completion. (Ref: Page 23)"
+  },
+  {
+    "question": "What is entered in the final remark?",
+    "answer": "Case status summary, decision, and special notes if any deviation approved. (Ref: Page 23)"
+  },
+  {
+    "question": "How should cases be marked in the tracker?",
+    "answer": "Mark as “Completed ” or “Submitted to HO ” after final QC. (Ref: Page 23)"
+  },
+  {
+    "question": "What happens after final submission?",
+    "answer": "The case moves to policy issuance stage. (Ref: Page 23)"
+  },
+  {
+    "question": "Can a submitted case be reopened?",
+    "answer": "Only with approval from TL or CUW for rework. (Ref: Page 23) 🟦 SECTION 31: COMMON REASONS FOR CASE REJECTIONS (Ref: Page 23 – Case Summary SOP)"
+  },
+  {
+    "question": "What are the top reasons cases get rejected?",
+    "answer": "Missing PAN, mismatched DOB, invalid bank details, in complete medicals, or blurred documents. (Ref: Page 23)"
+  },
+  {
+    "question": "What is the main financial rejection cause?",
+    "answer": "Mismatch in income proof or unverifiable financial eligibility. (Ref: Page 23)"
+  },
+  {
+    "question": "What causes medical rejection?",
+    "answer": "Abnormal test results or incomplete reports. (Ref: Page 23)"
+  },
+  {
+    "question": "What documentation issues lead to rejection?",
+    "answer": "Invalid ID/address proof, name mismatch, or missing signature. (Ref: Page 23)"
+  },
+  {
+    "question": "What should underwriters do after rejection?",
+    "answer": "Record reas on clearly and close the case with “Rejected ” status. (Ref: Page 23)"
+  },
+  {
+    "question": "Can rejected cases be re -opened?",
+    "answer": "Only after proper rework and TL approval. (Ref: Page 23) 🟦 SECTION 32: UNDERWRITER REMARKS FORMAT (Ref: Page 23 – Case Summary SOP)"
+  },
+  {
+    "question": "Why are remarks important in case summary?",
+    "answer": "They document the reasoning and ensure transparency for audit and QC review. (Ref: Page 23)"
+  },
+  {
+    "question": "What should a good remark include?",
+    "answer": "Case summary, discrepancies, actions taken, and final decision. (Ref: Page 23)"
+  },
+  {
+    "question": "How to write remarks for approved cases?",
+    "answer": "Mention “Case reviewed as per IUW, documents validated, no discrepancy found, approved as per norms. ” (Ref: Page 23)"
+  },
+  {
+    "question": "How to write remarks for rejected cases?",
+    "answer": "“Case rejected due to document mismatch and incomplete medicals, verified with team lead. ” (Ref: Page 23)"
+  },
+  {
+    "question": "How to write remarks for pending FUPs?",
+    "answer": "“Case kept on hold due to pending financials, will review post submission. ” (Ref: Page 23) 🟦 SECTIO N 33: CASE SUMMARY FINAL CHECKLIST (Ref: Page 23 – Case Summary SOP)"
+  },
+  {
+    "question": "What is the final checklist before closing any case?",
+    "answer": "All FUPs closed, documents matched with IUW, signatures verified, photos matched, and remarks updated. (Ref: Page 23)"
+  },
+  {
+    "question": "What must be verified in PIV?",
+    "answer": "Ensure applicant photo and voice match. (Ref: Page 23)"
+  },
+  {
+    "question": "What must be checked for ACR?",
+    "answer": "Agent code, signature, and declaration correctness. (Ref: Page 23)"
+  },
+  {
+    "question": "What must be ensured for SAR?",
+    "answer": "Application number and name match IUW form. (Ref: Page 23)"
+  },
+  {
+    "question": "When can the case be marked as “Complete ”?",
+    "answer": "When all verification points pass and QC is cleared. (Ref: Page 23)"
+  }
+]
